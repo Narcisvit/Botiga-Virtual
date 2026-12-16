@@ -384,3 +384,22 @@ header h1 a {
     font-weight: bold;
     color: #1e2639;
 }
+
+
+
+
+
+.fffffff {
+    background-color: #dfac60;
+    border-radius: 5px;
+   
+    box-shadow: 0 3px 10px rgba(81, 211, 41, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+  
+     width: 800px; /* Canvia aquest valor per fer-lo més ample cap a la dreta (ex: 500px o 80%) */
+    height: 300px;
+      margin: 20px
+
+}
