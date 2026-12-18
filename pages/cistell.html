@@ -1,30 +1,102 @@
 <!DOCTYPE html>
 <html lang="ca">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cistell · BitForge</title>
-    <link rel="stylesheet" href="../css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BitForge - El teu cistell</title>
+  <link rel="stylesheet" href="../css/styles.css">
 </head>
-
 <body>
-<header>
-    <h1><a href="../index.html">Bit<span>Forge</span></a></h1>
-</header>
 
-    <nav>
+  <!-- Capçalera amb la mateixa estructura que la resta de la web -->
+  <header>
+    <h1><a href="../index.html">Bit<span>Forge</span></a></h1>
+  </header>
+
+     <nav>
         <ul>
             <li><a href="./Processadors.html">Processadors</a></li>
-            <li><a href="./contacte.html">Contacta</a></li>
-            <li><a href="./cistell.html">Cistell</a></li>
             <li><a href="./Targeta Grafica.html">Targeta</a></li>
+            <li><a href="./Placa.html">Placa</a></li>
+            <li><a href="./Ram.html">Ram</a></li>
+            <li><a href="./contacte.html">Contacta'ns</a></li>
+            <li><a href="./cistell.html">Cistell</a></li>
 
         </ul>
     </nav>
 
-    <footer>&copy; 2026 BitForge · Pàgina de pràctiques</footer>
+  <!-- Contingut principal -->
+  <main class="contenidor-cistell">
+    <div class="capcalera-cistell">
+      <h2>El teu cistell</h2>
+      <p>Tens 16 productes al cistell.</p>
+    </div>
+
+    <div class="graella-cistell">
+      <!-- Columna esquerra: Llista completa dels 16 productes -->
+      <section class="llista-productes">
+
+
+        <article class="targeta-producte-cistell">
+          <div class="miniatura-producte">CPU</div>
+          <div class="info-producte">
+            <span class="marca">INTEL</span>
+            <h3>Core i5-13600K</h3>
+          </div>
+          <div class="quantitat-producte">
+            <input type="number" value="1" min="0" aria-label="Quantitat Core i5-13600K">
+          </div>
+          <div class="preu-producte">319 €</div>
+        </article>
+
+
+ 
+
+        <article class="targeta-producte-cistell">
+          <div class="miniatura-producte">GPU</div>
+          <div class="info-producte">
+            <span class="marca">AMD</span>
+            <h3>NVIDIA GeForce RTX 5050</h3>
+          </div>
+          <div class="quantitat-producte">
+            <input type="number" value="1" min="0" aria-label="Quantitat NVIDIA GeForce RTX 5050">
+          </div>
+          <div class="preu-producte">474 €</div>
+        </article>
+
+      </section>
+
+      <!-- Columna dreta: Resum de la comanda -->
+      <aside class="resum-comanda">
+        <h3>Resum de la comanda</h3>
+        
+        <div class="linia-resum">
+          <span>Subtotal</span>
+          <span>6.112 €</span>
+        </div>
+        
+        <div class="linia-resum">
+          <span>Enviament</span>
+          <span class="text-verd">Gratis</span>
+        </div>
+
+        <hr>
+
+        <div class="linia-total">
+          <span>Total</span>
+          <span>6.112 €</span>
+        </div>
+
+        <a href="#" class="boto-finalitzar">Finalitza la compra</a>
+        <a href="Procesadors.html" class="enllac-continuar">Continua comprant</a>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Peu de pàgina -->
+  <footer>
+    <p>&copy; 2026 BitForge - Pàgina de pràctiques</p>
+  </footer>
 
 </body>
-
 </html>
